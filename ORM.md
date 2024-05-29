@@ -1,6 +1,6 @@
 # 全称
 
-Object/Relational Mapping
+Object Relational Mapping
 
 # 含义
 
