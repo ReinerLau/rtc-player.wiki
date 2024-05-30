@@ -31,3 +31,9 @@ export default defineEventHandler(() => {
 ```ts
 const { data } = await useFetch("/api/video");
 ```
+
+# 参考
+
+- https://orm.drizzle.team/docs/get-started-sqlite#better-sqlite3
+- https://nuxt.com/docs/getting-started/data-fetching#usefetch
+- https://nuxt.com/docs/guide/directory-structure/server
