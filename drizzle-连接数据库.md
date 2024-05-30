@@ -47,3 +47,4 @@ onMounted(async () => {
 - https://orm.drizzle.team/docs/get-started-sqlite#better-sqlite3
 - https://nuxt.com/docs/getting-started/data-fetching#usefetch
 - https://nuxt.com/docs/guide/directory-structure/server
+- https://github.com/nuxt/nuxt/issues/22688#issuecomment-1722944613
