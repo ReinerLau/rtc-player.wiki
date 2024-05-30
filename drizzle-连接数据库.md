@@ -32,6 +32,16 @@ export default defineEventHandler(() => {
 const { data } = await useFetch("/api/video");
 ```
 
+注意组合式函数都是建议在 script 标签的根作用域下执行的，不是在函数或者生命周期中，如果需要在可以使用 $fetch 代替
+
+```ts
+onMounted(async () => {
+  const data = await $fetch("/api/video", {
+    method: "GET",
+  });
+});
+```
+
 # 参考
 
 - https://orm.drizzle.team/docs/get-started-sqlite#better-sqlite3
