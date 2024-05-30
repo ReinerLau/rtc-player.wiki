@@ -38,6 +38,12 @@ pnpm drizzle-kit push
 
 生成了一个 sqlite.db 文件
 
+# 可视化查看数据库
+
+```shell
+pnpm drizzle-kit studio
+```
+
 # 参考
 
 - https://orm.drizzle.team/docs/get-started-sqlite#better-sqlite3
